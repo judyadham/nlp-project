@@ -1,0 +1,32 @@
+{
+  "wili": {
+    "conflicting_exact_texts": 0,
+    "conflicting_near_dup_keys": 0,
+    "minhash_pairs": 80,
+    "minhash_cross_label_pairs": 0,
+    "class_counts": {
+      "ara": 992,
+      "deu": 998,
+      "eng": 1000,
+      "fra": 980,
+      "hin": 966,
+      "ita": 1000,
+      "por": 990,
+      "rus": 990,
+      "spa": 982,
+      "tur": 990
+    }
+  },
+  "madar": {
+    "conflicting_exact_texts": 70,
+    "conflicting_near_dup_keys": 15,
+    "minhash_pairs": 0,
+    "minhash_cross_label_pairs": 0,
+    "class_counts": {
+      "BEI": 1936,
+      "CAI": 1950,
+      "RIY": 1931,
+      "TUN": 1965
+    }
+  }
+}

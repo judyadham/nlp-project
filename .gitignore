@@ -1,0 +1,73 @@
+
+# ==========================================
+# MADAR DATASET - RESTRICTED LICENSED DATA
+# Keep all MADAR files locally, but do not upload them to GitHub.
+# ==========================================
+
+# Original MADAR dataset
+data/raw/madar/
+
+# Processed MADAR text
+data/processed/madar_*.csv
+
+# MADAR train/dev/test splits
+data/splits/madar_*.csv
+
+# MADAR error analysis containing original sentences
+results/error_analysis/madar_errors.*
+
+# MADAR test predictions containing original sentences
+results/final/madar_test_predictions.csv
+results/final/madar_test_truncated.csv
+
+# MADAR inspection examples containing original sentences
+results/inspection/madar_examples.md
+
+
+# ==========================================
+# WILI DATASET DOWNLOAD
+# ==========================================
+
+# Downloaded WiLI archive
+data/raw/wili/zenodo/
+
+
+# ==========================================
+# PYTHON TEMPORARY FILES
+# ==========================================
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.pyo
+
+
+# ==========================================
+# EDITOR AND OPERATING SYSTEM FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+# ==========================================
+# ENVIRONMENT AND SECRET FILES
+# ==========================================
+
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+
+*.log
+*.tmp
+*.temp

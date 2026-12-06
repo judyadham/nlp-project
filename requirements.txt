@@ -1,0 +1,9 @@
+# Tested with Python 3.14 on macOS (CPU only). Python >= 3.10 should work.
+numpy>=1.26
+torch>=2.2
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.3   # ONLY: data splitting, metrics, and cross-checks inside tests
+pytest>=8.0         # used by the tests notebook (approx, raises, parametrize)
+jupyter>=1.0        # to open and run the notebooks
+nbformat>=5.9        # the notebooks load 00_library.ipynb with it

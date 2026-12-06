@@ -1,0 +1,78 @@
+{
+  "wili": {
+    "train": {
+      "rows": 7910,
+      "per_class": {
+        "ara": 793,
+        "deu": 798,
+        "eng": 800,
+        "fra": 784,
+        "hin": 773,
+        "ita": 800,
+        "por": 792,
+        "rus": 792,
+        "spa": 786,
+        "tur": 792
+      }
+    },
+    "dev": {
+      "rows": 989,
+      "per_class": {
+        "ara": 99,
+        "deu": 100,
+        "eng": 100,
+        "fra": 98,
+        "hin": 97,
+        "ita": 100,
+        "por": 99,
+        "rus": 99,
+        "spa": 98,
+        "tur": 99
+      }
+    },
+    "test": {
+      "rows": 989,
+      "per_class": {
+        "ara": 100,
+        "deu": 100,
+        "eng": 100,
+        "fra": 98,
+        "hin": 96,
+        "ita": 100,
+        "por": 99,
+        "rus": 99,
+        "spa": 98,
+        "tur": 99
+      }
+    }
+  },
+  "madar": {
+    "train": {
+      "rows": 6237,
+      "per_class": {
+        "BEI": 1554,
+        "CAI": 1559,
+        "RIY": 1549,
+        "TUN": 1575
+      }
+    },
+    "dev": {
+      "rows": 780,
+      "per_class": {
+        "BEI": 194,
+        "CAI": 197,
+        "RIY": 194,
+        "TUN": 195
+      }
+    },
+    "test": {
+      "rows": 765,
+      "per_class": {
+        "BEI": 188,
+        "CAI": 194,
+        "RIY": 188,
+        "TUN": 195
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+[wili] stage A: features
+  run  1 A      ngram=1-2 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.9940 acc=0.9939 (epoch 8/13)
+  run  2 A      ngram=1-3 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.9950 acc=0.9949 (epoch 3/8)
+  run  3 A      ngram=1-4 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.9940 acc=0.9939 (epoch 3/8)
+  run  4 A      ngram=1-5 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.9940 acc=0.9939 (epoch 2/7)
+  run  5 A      ngram=1-4 feats=20000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.9950 acc=0.9949 (epoch 3/8)
+  run  6 A      ngram=1-4 feats=100000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.9940 acc=0.9939 (epoch 2/7)
+  run  7 A      ngram=1-4 feats=all sub=True lr=0.01 wd=1e-05 -> dev F1=0.9940 acc=0.9939 (epoch 3/8)
+  run  8 A      ngram=1-4 feats=50000 sub=False lr=0.01 wd=1e-05 -> dev F1=0.9940 acc=0.9939 (epoch 3/8)
+[wili] stage B: optimiser (features from run 2)
+  run  9 B      ngram=1-3 feats=50000 sub=True lr=0.003 wd=0.0 -> dev F1=0.9950 acc=0.9949 (epoch 11/16)
+  run 10 B      ngram=1-3 feats=50000 sub=True lr=0.003 wd=1e-05 -> dev F1=0.9950 acc=0.9949 (epoch 10/15)
+  run 11 B      ngram=1-3 feats=50000 sub=True lr=0.003 wd=0.0001 -> dev F1=0.9930 acc=0.9929 (epoch 7/12)
+  run 12 B      ngram=1-3 feats=50000 sub=True lr=0.01 wd=0.0 -> dev F1=0.9950 acc=0.9949 (epoch 3/8)
+  run 13 B      ngram=1-3 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.9950 acc=0.9949 (epoch 3/8)
+  run 14 B      ngram=1-3 feats=50000 sub=True lr=0.01 wd=0.0001 -> dev F1=0.9940 acc=0.9939 (epoch 7/12)
+  run 15 B      ngram=1-3 feats=50000 sub=True lr=0.03 wd=0.0 -> dev F1=0.9950 acc=0.9949 (epoch 3/8)
+  run 16 B      ngram=1-3 feats=50000 sub=True lr=0.03 wd=1e-05 -> dev F1=0.9950 acc=0.9949 (epoch 2/7)
+  run 17 B      ngram=1-3 feats=50000 sub=True lr=0.03 wd=0.0001 -> dev F1=0.9940 acc=0.9939 (epoch 3/8)
+[wili] selected run 2: dev macro-F1 0.9950
+[wili] saved model: dev acc=0.9949 macro-F1=0.9950; top confusions [('tur', 'eng', 2), ('deu', 'eng', 1), ('fra', 'eng', 1), ('spa', 'deu', 1)]
+[wili] epoch 30: train loss 0.0105 dev loss 0.0387 dev F1 0.9940; min dev loss 0.0380 at epoch 25
+[madar] stage A: features
+  run  1 A      ngram=1-2 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.7628 acc=0.7628 (epoch 5/10)
+  run  2 A      ngram=1-3 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.8666 acc=0.8667 (epoch 11/16)
+  run  3 A      ngram=1-4 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.8870 acc=0.8872 (epoch 4/9)
+  run  4 A      ngram=1-5 feats=50000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.8870 acc=0.8872 (epoch 4/9)
+  run  5 A      ngram=1-4 feats=20000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.8856 acc=0.8859 (epoch 4/9)
+  run  6 A      ngram=1-4 feats=100000 sub=True lr=0.01 wd=1e-05 -> dev F1=0.8870 acc=0.8872 (epoch 4/9)
+  run  7 A      ngram=1-4 feats=all sub=True lr=0.01 wd=1e-05 -> dev F1=0.8870 acc=0.8872 (epoch 4/9)
+  run  8 A      ngram=1-4 feats=50000 sub=False lr=0.01 wd=1e-05 -> dev F1=0.8883 acc=0.8885 (epoch 4/9)
+[madar] stage B: optimiser (features from run 8)
+  run  9 B      ngram=1-4 feats=50000 sub=False lr=0.003 wd=0.0 -> dev F1=0.8883 acc=0.8885 (epoch 11/16)
+  run 10 B      ngram=1-4 feats=50000 sub=False lr=0.003 wd=1e-05 -> dev F1=0.8883 acc=0.8885 (epoch 11/16)
+  run 11 B      ngram=1-4 feats=50000 sub=False lr=0.003 wd=0.0001 -> dev F1=0.8858 acc=0.8859 (epoch 11/16)
+  run 12 B      ngram=1-4 feats=50000 sub=False lr=0.01 wd=0.0 -> dev F1=0.8910 acc=0.8910 (epoch 9/14)
+  run 13 B      ngram=1-4 feats=50000 sub=False lr=0.01 wd=1e-05 -> dev F1=0.8883 acc=0.8885 (epoch 4/9)
+  run 14 B      ngram=1-4 feats=50000 sub=False lr=0.01 wd=0.0001 -> dev F1=0.8806 acc=0.8808 (epoch 4/9)
+  run 15 B      ngram=1-4 feats=50000 sub=False lr=0.03 wd=0.0 -> dev F1=0.8872 acc=0.8872 (epoch 1/6)
+  run 16 B      ngram=1-4 feats=50000 sub=False lr=0.03 wd=1e-05 -> dev F1=0.8872 acc=0.8872 (epoch 1/6)
+  run 17 B      ngram=1-4 feats=50000 sub=False lr=0.03 wd=0.0001 -> dev F1=0.8769 acc=0.8769 (epoch 1/6)
+[madar] selected run 12: dev macro-F1 0.8910
+[madar] saved model: dev acc=0.8910 macro-F1=0.8910; top confusions [('RIY', 'TUN', 12), ('BEI', 'CAI', 11), ('CAI', 'RIY', 9), ('CAI', 'TUN', 9), ('BEI', 'TUN', 8)]
+[madar] epoch 30: train loss 0.0129 dev loss 0.3184 dev F1 0.8807; min dev loss 0.3076 at epoch 18
+| task | model | dev_accuracy | dev_macro_f1 |
+|---|---|---|---|
+| wili | Naive Bayes (baseline) | 0.9828 | 0.9831 |
+| wili | TF-IDF + softmax (core) | 0.9949 | 0.9950 |
+| madar | Naive Bayes (baseline) | 0.8731 | 0.8732 |
+| madar | TF-IDF + softmax (core) | 0.8910 | 0.8910 |
+
